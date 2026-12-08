@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "name": "Untitled project",
+  "parts": [
+    {
+      "id": "uno1",
+      "type": "uno",
+      "props": {},
+      "x": -480,
+      "y": -360,
+      "rot": 0
+    },
+    {
+      "id": "joystick1",
+      "type": "joystick",
+      "props": {},
+      "x": 360,
+      "y": -300,
+      "rot": 0
+    },
+    {
+      "id": "bb1",
+      "type": "breadboard",
+      "props": {},
+      "x": -820,
+      "y": 280,
+      "rot": 0
+    },
+    {
+      "id": "servo1",
+      "type": "servo",
+      "props": {
+        "model": "custom",
+        "min_pulse": 544,
+        "max_pulse": 2400,
+        "range": 180,
+        "speed": 600,
+        "mode": "positional",
+        "rpm": 110,
+        "neutral": 1500,
+        "dead_band": 35,
+        "idle_ma": 10,
+        "moving_ma": 150
+      },
+      "x": 160,
+      "y": -240,
+      "rot": 0
+    }
+  ],
+  "wires": [
+    {
+      "id": "w1",
+      "from": "uno1:GNDb",
+      "to": "joystick1:GND",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": -300,
+          "y": 120
+        },
+        {
+          "x": 420,
+          "y": 120
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "from": "uno1:A0",
+      "to": "joystick1:VRX",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": -220,
+          "y": 200
+        },
+        {
+          "x": 460,
+          "y": 200
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "from": "servo1:PWM",
+      "to": "uno1:9",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 120,
+          "y": -180
+        },
+        {
+          "x": 120,
+          "y": -400
+        },
+        {
+          "x": -220,
+          "y": -400
+        }
+      ]
+    },
+    {
+      "id": "w7",
+      "from": "uno1:GNDc",
+      "to": "bb1:tn22",
+      "color": "#d94f9c",
+      "bends": [
+        {
+          "x": -280,
+          "y": 200
+        }
+      ]
+    },
+    {
+      "id": "w8",
+      "from": "joystick1:VCC",
+      "to": "uno1:3V3",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 440,
+          "y": -20
+        },
+        {
+          "x": -340,
+          "y": -20
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "from": "uno1:5V",
+      "to": "bb1:tp21",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": -320,
+          "y": 240
+        },
+        {
+          "x": -300,
+          "y": 240
+        }
+      ]
+    },
+    {
+      "id": "w9",
+      "from": "joystick1:SW",
+      "to": "bb1:tp25",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 500,
+          "y": -20
+        },
+        {
+          "x": -220,
+          "y": -20
+        },
+        {
+          "x": -180,
+          "y": 40
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "from": "servo1:VCC",
+      "to": "bb1:tp30",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 80,
+          "y": -160
+        },
+        {
+          "x": 80,
+          "y": 280
+        },
+        {
+          "x": -100,
+          "y": 280
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "from": "servo1:GND",
+      "to": "bb1:tn30",
+      "color": "#20b2c6",
+      "bends": [
+        {
+          "x": 40,
+          "y": -140
+        },
+        {
+          "x": 40,
+          "y": 260
+        },
+        {
+          "x": -100,
+          "y": 260
+        }
+      ]
+    }
+  ]
+}
